@@ -40,6 +40,10 @@ compra sandbox, atualização transacional do saldo e histórico de pedidos no T
 - CLI para catálogo, estoque, aprovação mock e ajustes auditáveis.
 - Docker, PostgreSQL, Alembic e testes unitários do núcleo.
 
+[Validação técnica e limites operacionais](docs/VALIDACAO-2026-12-08.md):
+o aviso do Telegram pode não chegar em falhas de rede; o resultado permanece
+disponível em **Meus pedidos**.
+
 ## Arquitetura
 
 ```mermaid
@@ -302,7 +306,7 @@ Antes de produção, siga [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) e
 
 ## Autor
 
-Desenvolvido por **Kaz** — [@DevKaz-source](https://github.com/DevKaz-source).
+Desenvolvido por **Voiden** — [@voiden-dev](https://github.com/voiden-dev).
 
 Desenvolvedor Python focado em automações, bots para Telegram e backends transacionais.
 Disponível para projetos freelance.
