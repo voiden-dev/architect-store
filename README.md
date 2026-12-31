@@ -10,7 +10,7 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.115+-009688?logo=fastapi&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)
 ![Status](https://img.shields.io/badge/status-sandbox-F59E0B)
-[![CI](https://github.com/DevKaz-source/architect-store/actions/workflows/ci.yml/badge.svg)](https://github.com/DevKaz-source/architect-store/actions/workflows/ci.yml)
+[![CI](https://github.com/voiden-dev/architect-store/actions/workflows/ci.yml/badge.svg)](https://github.com/voiden-dev/architect-store/actions/workflows/ci.yml)
 
 [Português](README.pt-BR.md) · [Architecture](#architecture) · [Run locally](#run-locally) · [Security](SECURITY.md)
 
@@ -190,7 +190,7 @@ technical evaluation; reuse rights remain reserved.
 
 ## Author
 
-Built by **Kaz** — [@DevKaz-source](https://github.com/DevKaz-source).
+Built by **Voiden** — [@voiden-dev](https://github.com/voiden-dev).
 
 Python developer focused on automation, Telegram bots and transaction-safe backend
 systems. Available for freelance projects.

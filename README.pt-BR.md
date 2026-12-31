@@ -306,7 +306,7 @@ Antes de produção, siga [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) e
 
 ## Autor
 
-Desenvolvido por **Kaz** — [@DevKaz-source](https://github.com/DevKaz-source).
+Desenvolvido por **Voiden** — [@voiden-dev](https://github.com/voiden-dev).
 
 Desenvolvedor Python focado em automações, bots para Telegram e backends transacionais.
 Disponível para projetos freelance.
